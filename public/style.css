@@ -1,0 +1,27 @@
+:root { font-family: system-ui, sans-serif; color: #edf0ff; background: #101629; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main { width: min(calc(100% - 32px), 760px); margin: auto; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 0; border-bottom: 1px solid #465378; }
+a { color: #c8d5ff; }
+main { margin-block: 32px; background: #1b2440; border: 1px solid #465378; border-radius: 22px; padding: clamp(16px, 4vw, 32px); }
+h1 { font-size: clamp(1.8rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 .6em; }
+h2 { font-size: 1.25rem; }
+p { line-height: 1.55; }
+button, input, textarea { font: inherit; }
+button { background: #bdfa83; color: #182719; border: 0; border-radius: 10px; padding: 11px 16px; min-height: 44px; font-weight: 700; cursor: pointer; }
+button.secondary, button.choice { background: #303e64; color: #fff; }
+button.choice { display: block; width: 100%; text-align: left; margin-bottom: 8px; }
+button:disabled { cursor: default; }
+button.choice.correct, .correct { background: #c7f9ab; color: #142117; }
+button.choice.incorrect, .incorrect { background: #ffd0d7; color: #381821; }
+:focus-visible { outline: 3px solid #fdde80; outline-offset: 3px; }
+input:not([type=radio]), textarea { width: 100%; background: #111a30; color: #fff; border: 1px solid #7b8ab6; border-radius: 8px; padding: 10px; }
+label { display: block; margin: 10px 0; }
+label > input:not([type=radio]), label > textarea { display: block; margin-top: 6px; }
+fieldset { border: 1px solid #647294; border-radius: 12px; margin: 14px 0; padding: 12px; min-width: 0; }
+.row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-block: 12px; }
+.answer { padding: 10px; border-radius: 8px; }
+.review { border-top: 1px solid #465378; margin-top: 16px; }
+progress { width: 100%; accent-color: #bdfa83; }
+.status { color: #ffd0d7; }

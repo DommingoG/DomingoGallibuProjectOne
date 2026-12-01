@@ -1,0 +1,7 @@
+{
+  "name": "shs-review-quest",
+  "private": true,
+  "version": "2.0.0",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" }
+}
